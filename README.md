@@ -15,7 +15,7 @@ Some skills mention helper scripts or paths from the original ECC project; those
 
 ## Install
 ```text
-/plugin marketplace add junksidetm/darkside-toolkit
+/plugin marketplace add mrdarksidetm/darkside-toolkit
 /plugin install darkside-toolkit@darkside-toolkit
 ```
 Then restart Claude Code. Install context-mode separately.
@@ -23,7 +23,7 @@ Then restart Claude Code. Install context-mode separately.
 ## Source mirrors
 | Platform | Role | URL |
 |---|---|---|
-| GitHub | Main | https://github.com/junksidetm/darkside-toolkit |
+| GitHub | Main | https://github.com/mrdarksidetm/darkside-toolkit |
 | GitLab | Mirror | https://gitlab.com/mrdarksidetm/darkside-toolkit |
 | Codeberg | Mirror | https://codeberg.org/mrdarksidetm/darkside-toolkit |
 

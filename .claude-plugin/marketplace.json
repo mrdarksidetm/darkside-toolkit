@@ -1,6 +1,6 @@
 {
   "name": "darkside-toolkit",
-  "owner": { "name": "junksidetm" },
+  "owner": { "name": "mrdarksidetm" },
   "description": "Curated hook-free skills and agents that coexist with context-mode.",
   "plugins": [
     {
